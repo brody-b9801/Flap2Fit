@@ -172,3 +172,4 @@ LightingData.asset     binary
 
 # Keep GitHub Pages media out of LFS so Pages can serve it
 docs/*.mp4 -filter -diff -merge -text
+docs/*.ttf -filter -diff -merge -text
