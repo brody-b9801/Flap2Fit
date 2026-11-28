@@ -169,3 +169,6 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Keep GitHub Pages media out of LFS so Pages can serve it
+docs/*.mp4 -filter -diff -merge -text
